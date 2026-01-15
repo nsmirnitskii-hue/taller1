@@ -1,0 +1,5 @@
+Coche 
+	STR matricula
+	STR modelo 
+	STR color 
+	STR fechaEntrada 
